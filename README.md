@@ -2,13 +2,13 @@
 
 # Hi 👋, I'm Yasin Ahmed
 
-### Product Designer • Design System Expert • Design Tokens Architecture • End-to-End Product Designer • Cognitive Designer • Lean UX • UI/UX Instructor
+### Product Designer • Design System Expert • Design Tokens Architect • End-to-End Product Designer • Cognitive Designer • Lean UX • UI/UX Instructor
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=yasinahmeduiux&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=yasinahmeduiux&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
-Designing Interactive & Intuitive Digital Products while Managing End-to-End Product Development.
+Designing intuitive digital products while bridging the gap between design, engineering, and business strategy.
 
 ---
 
@@ -16,25 +16,17 @@ Designing Interactive & Intuitive Digital Products while Managing End-to-End Pro
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=yasinahmeduiux&theme=github-dark&hide_border=false"/>
+<img src="https://streak-stats.demolab.com?user=yasinahmeduiux&theme=github-dark&hide_border=true"/>
 
 </p>
-
----
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yasinahmeduiux&theme=github-dark"/>
-
----
-
-[![](https://visitcount.itsvg.in/api?id=yasinahmeduiux&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ---
 
@@ -44,21 +36,23 @@ Designing Interactive & Intuitive Digital Products while Managing End-to-End Pro
 
 💼 **Previous Role:** Lead Project Manager at **Bongo Source**
 
-🎨 Pro Figma Designer passionate about scalable Design Systems
+🎨 Passionate about building scalable Design Systems & Design Tokens
 
-💻 Front-End Developer building responsive web applications
+💻 Front-End Developer focused on modern web applications
 
-🎯 Mission: Merge beautiful design with high-performance engineering
+🚀 Experienced in Product Strategy, UX Research, Design Systems & Developer Handoff
+
+🎯 Mission: Build products people love through great UX and scalable engineering.
 
 ---
 
-# 📊 Quick Stats
+# 📈 Quick Stats
 
 <table>
 <tr>
 
 <td align="center">
-<h2>11+</h2>
+<h2>6+</h2>
 Years Experience
 </td>
 
@@ -81,59 +75,71 @@ Countries Worldwide
 </table>
 
 <p>
-<i>Let's connect and build something amazing together.</i>
+<i>Let's build something amazing together.</i>
 </p>
+
+---
+
+# 🌐 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yasinahmeduiux.figma.site)
+
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/yasinahmeduiux)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasinahmeduiux)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasinahmeduiux)
+
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yasinahmeduiux)
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/yasinahmeduiux)
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yasinahmeduiux)
+
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yasinahmeduiux)
+
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasinahmeduiux@gmail.com)
+
+---
+
+# 📌 Featured Expertise
+
+- Product Design
+- Mobile App Design
+- SaaS Design
+- UX Strategy
+- Design Systems
+- Design Tokens
+- Figma Variables
+- Component Libraries
+- UX Research
+- Wireframing
+- Prototyping
+- Information Architecture
+- User Flow
+- Responsive Design
+- HTML
+- CSS
+- Tailwind CSS
+- JavaScript
+- React
+- Next.js
+- Git & GitHub
+- Vercel
+- AI Assisted Development
+
+---
+
+# 📫 Let's Connect
+
+💼 Open for Remote Product Design Opportunities
+
+📧 **Email:** yasinahmeduiux@gmail.com
+
+🌐 **Portfolio:** https://yasinahmeduiux.figma.site
+
+💙 Thanks for visiting my profile!
+
+⭐ If you like my work, consider following me or starring one of my repositories.
 
 </div>
-
----
-
-# 🌐 Connect with Me
-
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/yasinahmeduiux)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/yasinahmeduiux)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=facebook&logoColor=white)](https://facebook.com/yasinahmeduiux)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/yasinahmeduiux)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yasinahmeduiux)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=pinterest&logoColor=white)](https://pinterest.com/yasinahmeduiux)
-[![X](https://img.shields.io/badge/X-black.svg?logo=x&logoColor=white)](https://x.com/yasinahmeduiux)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@yasinahmeduiux)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yasinahmeduiux@gmail.com)
-
----
-
-# 💻 Tech Stack
-
-(Keep your existing Tech Stack exactly as it is.)
-
----
-
-# ☁️ Server Stack
-
-(Keep your existing Server Stack exactly as it is.)
-
----
-
-# 🎨 Design Stack
-
-(Keep your existing Design Stack exactly as it is.)
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=yasinahmeduiux&theme=algolia&row=1&column=7"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/yasinahmeduiux/yasinahmeduiux/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
-
-⭐️ From **Yasin Ahmed**
