@@ -16,35 +16,20 @@ Designing intuitive digital products while bridging the gap between design, engi
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=yasinahmeduiux&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=yasinahmeduiux&theme=github-dark&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🌟 About Me
-
-🔭 **Current Role:** Product Designer at **Grameenphone**
-
-💼 **Previous Role:** Lead Project Manager at **Bongo Source**
-
-🎨 Passionate about building scalable Design Systems & Design Tokens
-
-💻 Front-End Developer focused on modern web applications
-
-🚀 Experienced in Product Strategy, UX Research, Design Systems & Developer Handoff
-
-🎯 Mission: Build products people love through great UX and scalable engineering.
-
----
 
 # 📈 Quick Stats
 
