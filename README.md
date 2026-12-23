@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Yasin Ahmed
 
-### Product Designer • Design System Expert • Design Tokens Architect • End-to-End Product Designer • Cognitive Designer • Lean UX • UI/UX Instructor
+### Product Designer | Enterprise Design System  |  Design Tokens Architecture | Principal Design Systems Architect | End to End Product Designer | Cognitive Designer | Lean UX
 
 <p>
 <img src="https://komarev.com/ghpvc/?username=yasinahmeduiux&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
@@ -16,20 +16,19 @@ Designing intuitive digital products while bridging the gap between design, engi
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=yasinahmeduiux&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Yasin Ahmed's GitHub stats"/>
 
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yasinahmeduiux&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=yasinahmeduiux&theme=github-dark&hide_border=true"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=yasinahmeduiux&theme=github-dark&hide_border=true" alt="GitHub streak"/>
 
 </p>
 
 ---
-
 
 # 📈 Quick Stats
 
@@ -66,41 +65,12 @@ Countries Worldwide
 ---
 
 
-# 📌 Featured Expertise
-
-- Product Design
-- Mobile App Design
-- SaaS Design
-- UX Strategy
-- Design Systems
-- Design Tokens
-- Figma Variables
-- Component Libraries
-- UX Research
-- Wireframing
-- Prototyping
-- Information Architecture
-- User Flow
-- Responsive Design
-- HTML
-- CSS
-- Tailwind CSS
-- JavaScript
-- React
-- Next.js
-- Git & GitHub
-- Vercel
-- AI Assisted Development
-
----
-
 # 📫 Let's Connect
 
 💼 Open for Remote Product Design Opportunities
 
 📧 **Email:** yasinahmeduiux@gmail.com
 
-🌐 **Portfolio:** https://yasinahmeduiux.figma.site
 
 💙 Thanks for visiting my profile!
 
